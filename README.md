@@ -5,6 +5,8 @@ CSDS 465 final project. I used a U-Net (ResNet-34) for polyp segmentation and ad
 ## Main finding
 Significance testing is where the most interesting information came from. Most copy-paste methods and targeting pipelines were statistically insignificant, or in many cases significantly negative, for cross-hospital generalization. All methods scored well on the same-hospital test sets, but the number of difficult polyps is small compared to the whole set. Even with copy-paste additions, none of the copy-paste variants I tested reached a significant improvement. Reweighting showed potential, and future work can test against inpainting methods. For generalization, significant gains came from high-range colour variation, while targeting was often a hindrance. Further research should focus on cross-hospital image quality normalization and consistency, or on methods that hide these features while keeping meaningful polyp information.
 
+![Seen vs new hospitals](charts/fig_seen_vs_new.png)
+
 ## Setup
 The dataset is not included. It is the PraNet train/test release, downloaded by the first command below.
 
