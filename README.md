@@ -8,7 +8,7 @@ Significance testing is where the most interesting information came from. Most c
 ![Seen vs new hospitals](charts/fig_seen_vs_new.png)
 
 ## Setup
-The dataset is not included. It is the PraNet train/test release, downloaded by the first command below.
+The dataset is not included. It is the PraNet train/test release, downloaded by the first command below. The original PraNet paper is: https://github.com/DengPingFan/PraNet
 
     cd code
     pip install -r requirements.txt
