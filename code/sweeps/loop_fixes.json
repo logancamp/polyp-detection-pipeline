@@ -1,0 +1,18 @@
+{
+  "about": "Fixes to the loop: style-stressed misses, soft weak polyps, smoothed weights, random mix, skipping hopeless polyps, size/contrast focus. Run with --val_source clinicdb. 11 runs.",
+  "bases": {"ours": ["--method", "ours", "--cluster", "kmeans", "--embed", "both"]},
+  "variants": {
+    "default": [],
+    "stress_color": ["--stress", "color"],
+    "stress_style": ["--stress", "style"],
+    "stress_all": ["--stress", "all"],
+    "soft": ["--miss_mode", "soft"],
+    "ema05": ["--weight_ema", "0.5"],
+    "mix025": ["--random_mix", "0.25"],
+    "skip3": ["--skip_hopeless", "3"],
+    "focus_small": ["--focus", "small"],
+    "focus_low": ["--focus", "low_contrast"],
+    "focus_either": ["--focus", "small_or_low"]
+  },
+  "seeds": [0]
+}

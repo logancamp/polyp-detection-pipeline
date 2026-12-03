@@ -1,0 +1,17 @@
+base,setting,heldout_dice,heldout_iou,dice_std,seeds
+ours,miss_modethreshold_pick_moderare_reshow_frac0,0.9134318232536316,0.8605958223342896,0.0,1
+ours,miss_modeworst_pick_modenn_in_group_reshow_frac0,0.9130229949951172,0.8585888147354126,0.0,1
+ours,miss_modethreshold_pick_modenn_reshow_frac0,0.9114507436752319,0.8566833734512329,0.0,1
+ours,miss_modeworst_pick_moderare_reshow_frac0.5,0.9111242890357971,0.8567261099815369,0.0,1
+ours,miss_modethreshold_pick_moderare_reshow_frac0.5,0.9093447923660278,0.8528009653091431,0.0,1
+ours,miss_modeworst_pick_moderare_reshow_frac0,0.9085164666175842,0.8529117107391357,0.0,1
+ours,miss_modethreshold_pick_modegroup_reshow_frac0,0.9084084033966064,0.8528350591659546,0.0,1
+ours,miss_modeworst_pick_modenn_reshow_frac0,0.9068019986152649,0.8517680168151855,0.0,1
+ours,miss_modethreshold_pick_modegroup_reshow_frac0.5,0.9067990183830261,0.8520962595939636,0.0,1
+ours,miss_modethreshold_pick_modenn_in_group_reshow_frac0,0.9063683152198792,0.8498097658157349,0.0,1
+ours,miss_modeworst_pick_modegroup_reshow_frac0.5,0.905214250087738,0.8493412733078003,0.0,1
+ours,miss_modethreshold_pick_modenn_in_group_reshow_frac0.5,0.9039583802223206,0.8488597869873047,0.0,1
+ours,miss_modeworst_pick_modenn_reshow_frac0.5,0.9031745791435242,0.8487049341201782,0.0,1
+ours,miss_modeworst_pick_modegroup_reshow_frac0,0.9011179804801941,0.8441550135612488,0.0,1
+ours,miss_modeworst_pick_modenn_in_group_reshow_frac0.5,0.9006346464157104,0.8444420099258423,0.0,1
+ours,miss_modethreshold_pick_modenn_reshow_frac0.5,0.8986079096794128,0.8408771753311157,0.0,1

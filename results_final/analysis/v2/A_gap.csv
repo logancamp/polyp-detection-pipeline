@@ -1,0 +1,16 @@
+variant,"pick_vs_miss_distance (0 = on target, 1 = completely off)"
+hard,0.165
+ours,0.267
+ours_best,0.27
+ours_best_ft,0.242
+ours_best_nofocus,0.257
+ours_best_nophoto,0.332
+ours_best_nopois,0.263
+ours_dasa,0.297
+ours_frozen,0.296
+ours_v2a,0.266
+ours_v2b,0.078
+ours_v2c,0.177
+reweight,0.31
+reweight_best,0.352
+reweight_v2c,0.289

@@ -1,0 +1,15 @@
+{
+  "about": "Does choosing on a NEW hospital agree with the test sets? Run with --val_source clinicdb (train on Kvasir, held-out = all of ClinicDB). Compare this ranking with the final test table. 8 runs.",
+  "bases": {
+    "none": ["--method", "none"],
+    "ours": ["--method", "ours"],
+    "oursv2a": ["--method", "ours", "--pick_mode", "rare"],
+    "oursv2b": ["--method", "ours", "--miss_mode", "worst", "--pick_mode", "nn_in_group"],
+    "oursv2c": ["--method", "ours", "--cluster", "kmeans", "--embed", "both"],
+    "reweight": ["--method", "reweight"],
+    "reweightv2c": ["--method", "reweight", "--cluster", "kmeans", "--embed", "both"],
+    "nonegw": ["--method", "none", "--color_norm", "gray_world"]
+  },
+  "variants": {"default": []},
+  "seeds": [0]
+}

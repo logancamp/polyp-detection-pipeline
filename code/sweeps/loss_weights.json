@@ -1,0 +1,12 @@
+{
+  "about": "Step 1b. Dice vs BCE loss weights on the plain U-Net. 5 runs.",
+  "bases": {"none": ["--method", "none"]},
+  "variants": {
+    "default": [],
+    "dice1_bce0.5": ["--bce_w", "0.5"],
+    "dice0.5_bce1": ["--dice_w", "0.5"],
+    "dice_only": ["--bce_w", "0"],
+    "bce_only": ["--dice_w", "0"]
+  },
+  "seeds": [0]
+}

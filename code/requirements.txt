@@ -1,0 +1,11 @@
+torch>=2.1
+lightning>=2.2
+segmentation-models-pytorch>=0.3
+albumentations>=2.0
+scikit-learn>=1.3
+opencv-python
+numpy
+pandas
+matplotlib
+gdown
+transformers # v2: only for --depth (scripts/precompute_depth.py)

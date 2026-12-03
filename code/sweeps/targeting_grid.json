@@ -1,0 +1,10 @@
+{
+  "about": "Step 3. Which polyps count as weak x how they become pastes x hybrid re-showing, on our method. 16 runs.",
+  "bases": {"ours": ["--method", "ours"]},
+  "grid": {
+    "--miss_mode": ["threshold", "worst"],
+    "--pick_mode": ["nn", "group", "nn_in_group", "rare"],
+    "--reshow_frac": [0, 0.5]
+  },
+  "seeds": [0]
+}

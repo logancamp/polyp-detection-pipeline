@@ -1,0 +1,6 @@
+{
+  "about": "Step 1. Tune the plain U-Net (fair to the baseline). Pick the best by held-out Dice, then pass it to every later run, e.g. --lr 3e-4 --weight_decay 1e-3 --epochs 60. 12 runs.",
+  "bases": {"none": ["--method", "none"]},
+  "grid": {"--lr": [3e-4, 1e-4, 3e-5], "--weight_decay": [1e-4, 1e-3], "--epochs": [40, 60]},
+  "seeds": [0]
+}

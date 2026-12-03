@@ -1,0 +1,22 @@
+{
+  "version": "v2",
+  "sweep": "targeting_grid",
+  "settings_label": "lr0.0001_weight_decay0.001_epochs40_bce_w0.5",
+  "flags_on_every_run": [
+    "--lr",
+    "0.0001",
+    "--weight_decay",
+    "0.001",
+    "--epochs",
+    "40",
+    "--bce_w",
+    "0.5"
+  ],
+  "sweep_fixed": [],
+  "seeds": [
+    0
+  ],
+  "test": false,
+  "command": "python run_all.py --data_root data --out ../runs --results ../results --sweep sweeps/targeting_grid.json --shard 1/2 --workers 6",
+  "date": "2026-11-22 21:37"
+}

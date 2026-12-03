@@ -1,0 +1,9 @@
+{
+  "about": "Stronger color/lighting changes while training, tuned like any other setting. Run with --val_source clinicdb. 4 strengths x 2 bases = 8 runs.",
+  "bases": {
+    "none": ["--method", "none"],
+    "ours": ["--method", "ours", "--cluster", "kmeans", "--embed", "both"]
+  },
+  "grid": {"--photo_aug": [0, 0.5, 1, 1.5]},
+  "seeds": [0]
+}

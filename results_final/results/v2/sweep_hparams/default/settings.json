@@ -1,0 +1,13 @@
+{
+  "version": "v2",
+  "sweep": "hparams",
+  "settings_label": "default",
+  "flags_on_every_run": [],
+  "sweep_fixed": [],
+  "seeds": [
+    0
+  ],
+  "test": false,
+  "command": "python run_all.py --data_root data --out ../runs --results ../results --tune --shard 1/2 --workers 6",
+  "date": "2026-11-22 20:04"
+}

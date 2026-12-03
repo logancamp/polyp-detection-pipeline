@@ -1,0 +1,22 @@
+{
+  "about": "Step 5. Every other v2 knob switched on alone, on the baseline and on ours (so each knob's effect on the baseline and on our method can both be read). --depth needs scripts/precompute_depth.py first. cluster/embed change the split: read gain_vs_none. 15 settings x 2 bases = 30 runs.",
+  "bases": {"none": ["--method", "none"], "ours": ["--method", "ours"]},
+  "variants": {
+    "default": [],
+    "kmeans": ["--cluster", "kmeans"],
+    "hdbscan": ["--cluster", "hdbscan"],
+    "embed_hand": ["--embed", "hand"],
+    "embed_both": ["--embed", "both"],
+    "frame_crop": ["--frame_crop"],
+    "gray_world": ["--color_norm", "gray_world"],
+    "clahe": ["--color_norm", "clahe"],
+    "gray": ["--color_norm", "gray"],
+    "quality_aug": ["--quality_aug"],
+    "fourier": ["--style", "fourier"],
+    "mixstyle": ["--style", "mixstyle"],
+    "depth": ["--depth"],
+    "dasa": ["--dasa"],
+    "kmeans_both": ["--cluster", "kmeans", "--embed", "both"]
+  },
+  "seeds": [0]
+}

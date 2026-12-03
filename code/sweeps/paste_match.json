@@ -1,0 +1,16 @@
+{
+  "about": "Making pasted polyps fit their new image: color matching, Poisson cloning, and a wider size range. Run with --val_source clinicdb. 6 settings x 2 bases = 12 runs.",
+  "bases": {
+    "random": ["--method", "random"],
+    "ours": ["--method", "ours", "--cluster", "kmeans", "--embed", "both"]
+  },
+  "variants": {
+    "default": [],
+    "color": ["--paste_blend", "color"],
+    "poisson": ["--paste_blend", "poisson"],
+    "scale07": ["--paste_scale", "0.7"],
+    "color_scale07": ["--paste_blend", "color", "--paste_scale", "0.7"],
+    "poisson_scale07": ["--paste_blend", "poisson", "--paste_scale", "0.7"]
+  },
+  "seeds": [0]
+}

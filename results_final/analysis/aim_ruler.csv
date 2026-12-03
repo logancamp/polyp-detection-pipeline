@@ -1,0 +1,16 @@
+,in_unusual_group,in_unusual_group,in_smallest_fifth,in_smallest_fifth,in_faintest_fifth,in_faintest_fifth
+,mean,std,mean,std,mean,std
+method,,,,,,
+ours,0.266,0.064,0.248,0.073,0.171,0.018
+ours_best,0.29,0.223,0.544,0.179,0.485,0.103
+ours_best_ft,0.247,0.106,0.589,0.158,0.507,0.111
+ours_best_nofocus,0.21,0.117,0.303,0.17,0.293,0.038
+ours_best_nophoto,0.335,0.229,0.444,0.232,0.427,0.137
+ours_best_nopois,0.277,0.206,0.515,0.16,0.511,0.066
+ours_dasa,0.257,0.041,0.255,0.109,0.187,0.071
+ours_frozen,0.238,0.124,0.301,0.093,0.145,0.047
+ours_v2b,0.369,0.036,0.263,0.066,0.19,0.014
+ours_v2c,0.255,0.153,0.419,0.094,0.38,0.078
+reweight,0.233,0.111,0.212,0.064,0.167,0.031
+reweight_best,0.221,0.073,0.45,0.167,0.411,0.067
+reweight_v2c,0.191,0.084,0.254,0.129,0.216,0.107
